@@ -11,6 +11,7 @@
 
 ### Design System
 
+- [Design at Goldman Sachs](https://design.gs.com/home)
 - [Spectrum](https://spectrum.adobe.com/)
 
 
