@@ -16,6 +16,9 @@
 - [Design at Goldman Sachs](https://design.gs.com/home)
 - [Spectrum](https://spectrum.adobe.com/)
 
+### i18n
+
+- [react-i18next](https://react.i18next.com/)
 
 ### Misc
 
