@@ -7,6 +7,7 @@
 ### Library
 - [MUI](https://mui.com/)
 - [Minimal](https://minimals.cc/)
+- [the Front](https://thefront.maccarianagency.com/)
 - [Material App](https://material-app.bootlab.io/)
 - [bloomui/tokyo-free-white-react-admin-dashboard](https://github.com/bloomui/tokyo-free-white-react-admin-dashboard)
 - [minimal-ui-kit/material-kit-react](https://github.com/minimal-ui-kit/material-kit-react)
